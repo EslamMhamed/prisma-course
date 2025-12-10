@@ -4,11 +4,10 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "nodemon --exec ts-node index.ts"
-  },
-  "prisma": {
+    "dev": "nodemon --exec ts-node index.ts",
     "seed": "ts-node prisma/seed.ts"
   },
+
   "keywords": [],
   "author": "",
   "license": "ISC",
